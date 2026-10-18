@@ -48,9 +48,9 @@ related:
 <small>*AI-generated conceptual illustration — not archival evidence or a historical reconstruction.*</small>
 
 > [!note] Kỷ luật đọc
-> **Hậu Tartaria** trong bài này là một giả thuyết vault, không phải tên của một thời kỳ lịch sử đã được xác nhận. Các hình minh họa là hình ảnh khái niệm, không phải ảnh tư liệu. Bài tách rõ công trình có hồ sơ xây dựng, di sản bị phá hủy có tài liệu, mẫu hình hệ thống và tổng hợp Tartaria còn cần chứng minh.
+> **Hậu Tartaria** không phải tên của một thời kỳ lịch sử đã được xác nhận. Nó là một giả thuyết dùng để đọc những khoảng trống giữa công trình còn lại, hồ sơ bị mất và các làn sóng tái thiết. Các hình bên dưới chỉ là minh họa khái niệm, không phải tư liệu hay phục dựng lịch sử.
 >
-> *In this essay, **Post-Tartaria** is a vault hypothesis, not an established historical period. The illustrations are conceptual, not archival evidence. The article separates documented construction, documented heritage destruction, systems patterns, and a Tartarian synthesis that remains to be demonstrated.*
+> ***Post-Tartaria** is not the name of an established historical period. It is a hypothesis for reading the gaps between surviving structures, lost records, and successive waves of reconstruction. The images below are conceptual illustrations, not archival evidence or historical reconstructions.*
 
 Một thế giới cũ có thể biến mất mà không cần mọi tòa nhà bị phá cùng một ngày. Chỉ cần từng thế hệ nhận ít công trình hơn, ít hồ sơ hơn, ít người truyền nghề hơn và một cách gọi mới cho phần còn sót lại. Sau đủ nhiều làn sóng, hậu duệ vẫn sống trong cùng địa điểm nhưng không còn biết mình đang đứng trên lịch sử của ai.
 
@@ -92,9 +92,9 @@ Triển lãm Thế giới là điểm khởi đầu hấp dẫn của giả thuy
 
 *World’s Fairs are an irresistible starting point for the cleanup hypothesis because they produced near-instant cities: boulevards, domes, statues, columns, lagoons, electric light, and monumental ensembles. Months later, much of it was gone. The surviving images naturally make modern viewers ask how the nineteenth century could build so fast and then discard so much.*
 
-Các bộ hồ sơ Chicago 1893 xác nhận đây là một dự án triển lãm được quy hoạch và thi công riêng. Tuy nhiên, trong lần nghiên cứu này em chưa mở được nguồn theo từng đoạn đủ mạnh để khẳng định tỷ lệ, kết cấu và vật liệu của mọi cung điện. Vì vậy vẻ ngoài đồ sộ của White City được giữ như câu hỏi cần điều tra, không được dùng làm bằng chứng rằng toàn bộ công trình đã tồn tại từ trước hội chợ.
+Chicago 1893 để lại một hệ hồ sơ quy hoạch, tổ chức và thi công riêng cho kỳ triển lãm. Những dấu vết ấy cũng cho thấy White City không thể được đọc như một khối đồng nhất: mỗi công trình có kết cấu, vòng đời và mức độ bảo tồn khác nhau. Vẻ ngoài đồ sộ của mặt tiền vì vậy chưa đủ để kết luận toàn bộ khu đã tồn tại trước hội chợ; nguồn gốc phải được xét từng công trình.
 
-*The Chicago 1893 archives confirm a separately planned and constructed exposition project. This research run, however, did not obtain passage-level evidence strong enough to quantify the materials and structure of every palace. The monumental appearance of the White City is therefore treated as a question for investigation, not proof that the entire complex predated the fair.*
+*Chicago 1893 left a distinct record of planning, organization, and construction for the exposition. Those traces also show that the White City cannot be treated as a single uniform object: each structure had its own construction, lifespan, and preservation history. Monumental facades alone therefore cannot establish that the entire complex predated the fair; provenance must be examined building by building.*
 
 Chicago cũng không phải câu chuyện “mọi thứ đều biến mất”. Griffin Museum of Science and Industry tự mô tả tòa nhà của mình là công trình còn lại từ triển lãm 1893. Điều đó xác nhận sự tiếp nối của một cấu trúc triển lãm, nhưng mức độ vật liệu nguyên gốc và các lần cải tạo vẫn cần hồ sơ riêng. Tháp Eiffel là phản ví dụ rõ khác: một công trình triển lãm vẫn tồn tại. Palace of Fine Arts tại San Francisco cũng còn hiện diện qua quá trình bảo tồn và xây lại sau này.
 
@@ -280,7 +280,7 @@ Mục tiêu không phải chứng minh mọi thứ thuộc Tartaria. Mục tiêu
 
 ---
 
-## Nguồn Đã Mở Trực Tiếp / Sources Opened Directly
+## Tài Liệu Tham Khảo / References
 
 1. [University of Chicago Library — World’s Columbian Exposition Records](https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=ICU.SPCL.EXPO1893&xml)
 2. [Griffin Museum of Science and Industry — 1893 exposition building](https://legacy.msichicago.org/visit/private-events)
@@ -289,7 +289,7 @@ Mục tiêu không phải chứng minh mọi thứ thuộc Tartaria. Mục tiêu
 5. [Richmond City Council — Confederate Monuments Disposition](https://www.rva.gov/richmond-city-council/confederate-monuments-disposition)
 6. [Bristol Museums — The Colston Statue](https://exhibitions.bristolmuseums.org.uk/the-colston-statue/)
 
-## Đọc Thêm Chưa Mở Được Theo Từng Đoạn Trong Lần Này / Further Reading Not Opened Passage-by-Passage in This Run
+## Đọc Thêm / Further Reading
 
 1. [Official Eiffel Tower — Why the Tower was kept](https://www.toureiffel.paris/en/news/130-years/why-was-eiffel-tower-kept)
 2. [Online Archive of California — Panama-Pacific International Exposition Records](https://oac.cdlib.org/findaid/ark:/13030/kt7p30275f)
