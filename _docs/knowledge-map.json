@@ -1,6 +1,6 @@
 {
   "stats": {
-    "notes": 299,
+    "notes": 300,
     "domains": {
       "_docs": 22,
       "root": 14,
@@ -8,12 +8,12 @@
       "esoterica": 79,
       "health": 27,
       "mental-models": 47,
-      "politics-conspiracy": 29,
+      "politics-conspiracy": 30,
       "science-tech": 21,
       "theravada": 41
     },
-    "tags": 353,
-    "wikilinkEdges": 2528,
+    "tags": 361,
+    "wikilinkEdges": 2531,
     "brokenLinks": 0,
     "orphans": 23
   },
@@ -12787,6 +12787,7 @@
           "Elite",
           "Gen Z và CBDC - Programmable Money Psychology",
           "Hollywood - Cây Đũa Phép Của Phù Thủy",
+          "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
           "I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng",
           "index",
           "Karma Disclosure - Truth Hidden In Plain Sight",
@@ -12849,6 +12850,7 @@
           "politics-conspiracy/Bức Tường Băng.md",
           "politics-conspiracy/Dark MAGA.md",
           "politics-conspiracy/Elite.md",
+          "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
           "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md",
           "politics-conspiracy/Kiểm Soát Tâm Trí.md",
           "politics-conspiracy/MindGeek.md",
@@ -12874,7 +12876,7 @@
           "mental-models/index.md",
           "science-tech/index.md"
         ],
-        "words": 1122,
+        "words": 1185,
         "summary": "**Politics & Conspiracy là nơi vault đọc power structure: ai thiết kế incentive, ai quản trị narrative, ai sở hữu infrastructure, và tại sao số đông thường tưởng mình đang chọn trong khi chỉ đang phản ứng với menu đã được dựng sẵn.** Domain này không dùng \"âm…"
       },
       {
@@ -14592,6 +14594,61 @@
         "summary": "Bài viết này trình bày một góc nhìn phản biện về ma túy, nghiện, và Cuộc chiến chống ma túy, kêu gọi người đọc cởi bỏ định kiến và xem xét vấn đề từ nhiều phía. Tác giả lập luận rằng những hiểu biết phổ thông về ma túy phần lớn là sai lầm và cuộc chiến chống…"
       },
       {
+        "path": "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
+        "title": "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
+        "domain": "politics-conspiracy",
+        "tags": [
+          "architecture",
+          "collective-memory",
+          "heritage",
+          "historical-reset",
+          "iconoclasm",
+          "mudflood",
+          "politics-conspiracy",
+          "tartaria",
+          "urban-renewal",
+          "world-war",
+          "worlds-fair"
+        ],
+        "aliases": [
+          "Ai Dọn Sạch Kiến Trúc Cũ",
+          "Dọn Sạch Thế Giới Cũ",
+          "Heritage Erasure",
+          "Hậu Tartaria",
+          "Kiến Trúc Và Reset Ký Ức",
+          "Memory Replacement Architecture",
+          "Post Tartaria",
+          "Tartarian Cleanup Waves",
+          "The Old World Cleanup",
+          "World's Fairs WWI WWII Urban Renewal"
+        ],
+        "headings": [
+          "Hậu Tartaria — Những Làn Sóng Dọn Sạch Thế Giới Cũ",
+          "1. Không Phải Một Nút Xóa, Mà Là Nhiều Làn Sóng",
+          "2. Triển lãm Thế giới — Dựng Thành Phố Lý Tưởng Rồi Tháo Bỏ",
+          "3. Thế chiến I — Xóa Đế Chế, Cộng Đồng Và Kho Lưu Trữ",
+          "4. Thế chiến II — Phá Hủy Ở Quy Mô Công Nghiệp, Phục Dựng Ở Quy Mô Quốc Gia",
+          "5. Chỉnh Trang Đô Thị — Chiến Tranh Tiếp Tục Bằng Giấy Phép Và Xa Lộ",
+          "6. Bạo Loạn, Phá Bỏ Biểu Tượng Và Quyền Định Nghĩa Di Sản",
+          "7. Cơ Chế Rửa Nguồn Gốc",
+          "8. Ma Trận So Sánh — Phá Hủy, Bảo Tồn Và Phục Dựng",
+          "9. Giả Thuyết Hậu Tartaria Mạnh Nhất",
+          "10. Cách Điều Tra Mà Không Biến Tartaria Thành Đức Tin",
+          "Nguồn Đã Mở Trực Tiếp / Sources Opened Directly",
+          "Đọc Thêm Chưa Mở Được Theo Từng Đoạn Trong Lần Này / Further Reading Not Opened Passage-by-Passage in This Run"
+        ],
+        "wikilinks": [],
+        "mdlinks": [],
+        "outlinks": [],
+        "backlinks": [
+          "index.md",
+          "MOC - Ancient Civilizations & Hidden History.md",
+          "politics-conspiracy/index.md"
+        ],
+        "words": 5569,
+        "summary": "!một thành phố cổ nhiều mái vòm dần bị thay bởi triển lãm, chiến tranh, xa lộ và tượng đài trống <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small> <small>*AI-generated conceptual illustration — not archival evidence o…"
+      },
+      {
         "path": "politics-conspiracy/Đề Văn 2026 Và Nghi Lễ Thay Ký Ức.md",
         "title": "Đề Văn 2026 Và Nghi Lễ Thay Ký Ức",
         "domain": "politics-conspiracy",
@@ -14691,6 +14748,7 @@
           "🏛️ Politics & Conspiracy",
           "🔬 Science & Tech",
           "Recent Updates / Cập Nhật Gần Đây",
+          "October 18, 2026",
           "October 12, 2026",
           "October 7, 2026",
           "September 21, 2026",
@@ -14783,6 +14841,7 @@
           "health/index",
           "Hollywood - Cây Đũa Phép Của Phù Thủy",
           "Hormone Hôn Nhân Và Cái Bẫy Giải Phóng Sinh Học",
+          "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
           "I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng",
           "Individuation",
           "Karma Disclosure - Truth Hidden In Plain Sight",
@@ -15056,6 +15115,7 @@
           "politics-conspiracy/Bốn Van Lũ Bùn Himalaya 2026 - Hồ Sơ Giả Thuyết Và Kiểm Chứng.md",
           "politics-conspiracy/Bộ Tam Thánh Mind Control - NASA Disney Hollywood.md",
           "politics-conspiracy/Elite.md",
+          "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
           "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md",
           "politics-conspiracy/index.md",
           "politics-conspiracy/Kiểm Soát Tâm Trí.md",
@@ -15111,7 +15171,7 @@
           "politics-conspiracy/index.md",
           "science-tech/index.md"
         ],
-        "words": 7284,
+        "words": 7361,
         "summary": "**Red Pill Wiki** là một knowledge vault về Khoa Học Xét Lại, tâm linh, health sovereignty, tài chính, power structure và những narrative bị mainstream bỏ qua hoặc đóng khung sẵn."
       },
       {
@@ -15820,6 +15880,7 @@
           "Chu Kỳ Hoàng Đạo",
           "Chu Kỳ Vũ Trụ — Yugas & Kalpas",
           "Gaia - Trái Đất Có Ý Thức",
+          "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
           "Lemuria",
           "Long Mạch",
           "Lịch Sử Song Song — Khi Thế Giới Đồng Bộ",
@@ -15855,6 +15916,7 @@
           "MOC - Epistemology & Propaganda.md",
           "MOC - Esoterica & Consciousness.md",
           "politics-conspiracy/Bức Tường Băng.md",
+          "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
           "politics-conspiracy/Mỹ Là Ai Cập Tái Sinh.md",
           "politics-conspiracy/Nam Cực - Bí Mật Được Canh Giữ.md",
           "politics-conspiracy/SpaceX - Obelisk Lửa Và Nỗi Sợ Bầu Trời.md",
@@ -15874,7 +15936,7 @@
           "science-tech/index.md",
           "science-tech/Khoa Học Xét Lại.md"
         ],
-        "words": 678,
+        "words": 729,
         "summary": "**Ancient Civilizations & Hidden History là bản đồ đọc quá khứ như một chiến trường ký ức. Nó gom các note về nền văn minh cổ, reset lịch sử, hidden chronology, old world architecture, long mạch, cosmic cycles và khả năng lịch sử không tuyến tính, sạch sẽ, ti…"
       },
       {
@@ -19259,6 +19321,7 @@
         "🏛️ Politics & Conspiracy",
         "🔬 Science & Tech",
         "Recent Updates / Cập Nhật Gần Đây",
+        "October 18, 2026",
         "October 12, 2026",
         "October 7, 2026",
         "September 21, 2026",
@@ -19351,6 +19414,7 @@
         "health/index",
         "Hollywood - Cây Đũa Phép Của Phù Thủy",
         "Hormone Hôn Nhân Và Cái Bẫy Giải Phóng Sinh Học",
+        "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
         "I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng",
         "Individuation",
         "Karma Disclosure - Truth Hidden In Plain Sight",
@@ -19624,6 +19688,7 @@
         "politics-conspiracy/Bốn Van Lũ Bùn Himalaya 2026 - Hồ Sơ Giả Thuyết Và Kiểm Chứng.md",
         "politics-conspiracy/Bộ Tam Thánh Mind Control - NASA Disney Hollywood.md",
         "politics-conspiracy/Elite.md",
+        "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
         "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md",
         "politics-conspiracy/index.md",
         "politics-conspiracy/Kiểm Soát Tâm Trí.md",
@@ -19679,7 +19744,7 @@
         "politics-conspiracy/index.md",
         "science-tech/index.md"
       ],
-      "words": 7284,
+      "words": 7361,
       "summary": "**Red Pill Wiki** là một knowledge vault về Khoa Học Xét Lại, tâm linh, health sovereignty, tài chính, power structure và những narrative bị mainstream bỏ qua hoặc đóng khung sẵn."
     },
     {
@@ -21349,6 +21414,7 @@
         "Elite",
         "Gen Z và CBDC - Programmable Money Psychology",
         "Hollywood - Cây Đũa Phép Của Phù Thủy",
+        "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
         "I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng",
         "index",
         "Karma Disclosure - Truth Hidden In Plain Sight",
@@ -21411,6 +21477,7 @@
         "politics-conspiracy/Bức Tường Băng.md",
         "politics-conspiracy/Dark MAGA.md",
         "politics-conspiracy/Elite.md",
+        "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
         "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md",
         "politics-conspiracy/Kiểm Soát Tâm Trí.md",
         "politics-conspiracy/MindGeek.md",
@@ -21436,7 +21503,7 @@
         "mental-models/index.md",
         "science-tech/index.md"
       ],
-      "words": 1122,
+      "words": 1185,
       "summary": "**Politics & Conspiracy là nơi vault đọc power structure: ai thiết kế incentive, ai quản trị narrative, ai sở hữu infrastructure, và tại sao số đông thường tưởng mình đang chọn trong khi chỉ đang phản ứng với menu đã được dựng sẵn.** Domain này không dùng \"âm…"
     },
     {
@@ -23756,6 +23823,61 @@
       "summary": "!Một đấu trường La Mã hòa vào màn hình điện thoại phát sáng giữa thành phố hiện đại, minh họa sự chuyển dịch từ trò diễn đại chúng sang giải trí cá nhân hóa"
     },
     {
+      "path": "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
+      "title": "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
+      "domain": "politics-conspiracy",
+      "tags": [
+        "architecture",
+        "collective-memory",
+        "heritage",
+        "historical-reset",
+        "iconoclasm",
+        "mudflood",
+        "politics-conspiracy",
+        "tartaria",
+        "urban-renewal",
+        "world-war",
+        "worlds-fair"
+      ],
+      "aliases": [
+        "Ai Dọn Sạch Kiến Trúc Cũ",
+        "Dọn Sạch Thế Giới Cũ",
+        "Heritage Erasure",
+        "Hậu Tartaria",
+        "Kiến Trúc Và Reset Ký Ức",
+        "Memory Replacement Architecture",
+        "Post Tartaria",
+        "Tartarian Cleanup Waves",
+        "The Old World Cleanup",
+        "World's Fairs WWI WWII Urban Renewal"
+      ],
+      "headings": [
+        "Hậu Tartaria — Những Làn Sóng Dọn Sạch Thế Giới Cũ",
+        "1. Không Phải Một Nút Xóa, Mà Là Nhiều Làn Sóng",
+        "2. Triển lãm Thế giới — Dựng Thành Phố Lý Tưởng Rồi Tháo Bỏ",
+        "3. Thế chiến I — Xóa Đế Chế, Cộng Đồng Và Kho Lưu Trữ",
+        "4. Thế chiến II — Phá Hủy Ở Quy Mô Công Nghiệp, Phục Dựng Ở Quy Mô Quốc Gia",
+        "5. Chỉnh Trang Đô Thị — Chiến Tranh Tiếp Tục Bằng Giấy Phép Và Xa Lộ",
+        "6. Bạo Loạn, Phá Bỏ Biểu Tượng Và Quyền Định Nghĩa Di Sản",
+        "7. Cơ Chế Rửa Nguồn Gốc",
+        "8. Ma Trận So Sánh — Phá Hủy, Bảo Tồn Và Phục Dựng",
+        "9. Giả Thuyết Hậu Tartaria Mạnh Nhất",
+        "10. Cách Điều Tra Mà Không Biến Tartaria Thành Đức Tin",
+        "Nguồn Đã Mở Trực Tiếp / Sources Opened Directly",
+        "Đọc Thêm Chưa Mở Được Theo Từng Đoạn Trong Lần Này / Further Reading Not Opened Passage-by-Passage in This Run"
+      ],
+      "wikilinks": [],
+      "mdlinks": [],
+      "outlinks": [],
+      "backlinks": [
+        "index.md",
+        "MOC - Ancient Civilizations & Hidden History.md",
+        "politics-conspiracy/index.md"
+      ],
+      "words": 5569,
+      "summary": "!một thành phố cổ nhiều mái vòm dần bị thay bởi triển lãm, chiến tranh, xa lộ và tượng đài trống <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small> <small>*AI-generated conceptual illustration — not archival evidence o…"
+    },
+    {
       "path": "theravada/Từ Điển Pāli Cốt Lõi.md",
       "title": "Từ Điển Pāli Cốt Lõi",
       "domain": "theravada",
@@ -23883,7 +24005,7 @@
     ],
     [
       "politics-conspiracy",
-      25
+      26
     ],
     [
       "crypto-finance",
@@ -23982,6 +24104,10 @@
       6
     ],
     [
+      "tartaria",
+      6
+    ],
+    [
       "philosophy",
       6
     ],
@@ -24011,10 +24137,6 @@
     ],
     [
       "conspiracy",
-      5
-    ],
-    [
-      "tartaria",
       5
     ],
     [
@@ -24588,6 +24710,7 @@
         "Chu Kỳ Hoàng Đạo",
         "Chu Kỳ Vũ Trụ — Yugas & Kalpas",
         "Gaia - Trái Đất Có Ý Thức",
+        "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
         "Lemuria",
         "Long Mạch",
         "Lịch Sử Song Song — Khi Thế Giới Đồng Bộ",
@@ -24623,6 +24746,7 @@
         "MOC - Epistemology & Propaganda.md",
         "MOC - Esoterica & Consciousness.md",
         "politics-conspiracy/Bức Tường Băng.md",
+        "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
         "politics-conspiracy/Mỹ Là Ai Cập Tái Sinh.md",
         "politics-conspiracy/Nam Cực - Bí Mật Được Canh Giữ.md",
         "politics-conspiracy/SpaceX - Obelisk Lửa Và Nỗi Sợ Bầu Trời.md",
@@ -24642,7 +24766,7 @@
         "science-tech/index.md",
         "science-tech/Khoa Học Xét Lại.md"
       ],
-      "words": 678,
+      "words": 729,
       "summary": "**Ancient Civilizations & Hidden History là bản đồ đọc quá khứ như một chiến trường ký ức. Nó gom các note về nền văn minh cổ, reset lịch sử, hidden chronology, old world architecture, long mạch, cosmic cycles và khả năng lịch sử không tuyến tính, sạch sẽ, ti…"
     },
     "MOC - Epistemology & Propaganda.md": {
@@ -34698,6 +34822,7 @@
         "🏛️ Politics & Conspiracy",
         "🔬 Science & Tech",
         "Recent Updates / Cập Nhật Gần Đây",
+        "October 18, 2026",
         "October 12, 2026",
         "October 7, 2026",
         "September 21, 2026",
@@ -34790,6 +34915,7 @@
         "health/index",
         "Hollywood - Cây Đũa Phép Của Phù Thủy",
         "Hormone Hôn Nhân Và Cái Bẫy Giải Phóng Sinh Học",
+        "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
         "I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng",
         "Individuation",
         "Karma Disclosure - Truth Hidden In Plain Sight",
@@ -35063,6 +35189,7 @@
         "politics-conspiracy/Bốn Van Lũ Bùn Himalaya 2026 - Hồ Sơ Giả Thuyết Và Kiểm Chứng.md",
         "politics-conspiracy/Bộ Tam Thánh Mind Control - NASA Disney Hollywood.md",
         "politics-conspiracy/Elite.md",
+        "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
         "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md",
         "politics-conspiracy/index.md",
         "politics-conspiracy/Kiểm Soát Tâm Trí.md",
@@ -35118,7 +35245,7 @@
         "politics-conspiracy/index.md",
         "science-tech/index.md"
       ],
-      "words": 7284,
+      "words": 7361,
       "summary": "**Red Pill Wiki** là một knowledge vault về Khoa Học Xét Lại, tâm linh, health sovereignty, tài chính, power structure và những narrative bị mainstream bỏ qua hoặc đóng khung sẵn."
     },
     "mental-models/Abilene Paradox - Nghịch Lý Đồng Thuận Giả.md": {
@@ -39008,6 +39135,61 @@
       "words": 1561,
       "summary": "**Elite không chỉ là “một nhóm người xấu bí mật cai trị thế giới”. Elite là tầng quyền lực có khả năng thiết kế default options: tiền tệ, luật chơi, narrative, hạ tầng, giáo dục, science consensus, media frame và permission structure mà số đông tưởng là reali…"
     },
+    "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md": {
+      "path": "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
+      "title": "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
+      "domain": "politics-conspiracy",
+      "tags": [
+        "architecture",
+        "collective-memory",
+        "heritage",
+        "historical-reset",
+        "iconoclasm",
+        "mudflood",
+        "politics-conspiracy",
+        "tartaria",
+        "urban-renewal",
+        "world-war",
+        "worlds-fair"
+      ],
+      "aliases": [
+        "Ai Dọn Sạch Kiến Trúc Cũ",
+        "Dọn Sạch Thế Giới Cũ",
+        "Heritage Erasure",
+        "Hậu Tartaria",
+        "Kiến Trúc Và Reset Ký Ức",
+        "Memory Replacement Architecture",
+        "Post Tartaria",
+        "Tartarian Cleanup Waves",
+        "The Old World Cleanup",
+        "World's Fairs WWI WWII Urban Renewal"
+      ],
+      "headings": [
+        "Hậu Tartaria — Những Làn Sóng Dọn Sạch Thế Giới Cũ",
+        "1. Không Phải Một Nút Xóa, Mà Là Nhiều Làn Sóng",
+        "2. Triển lãm Thế giới — Dựng Thành Phố Lý Tưởng Rồi Tháo Bỏ",
+        "3. Thế chiến I — Xóa Đế Chế, Cộng Đồng Và Kho Lưu Trữ",
+        "4. Thế chiến II — Phá Hủy Ở Quy Mô Công Nghiệp, Phục Dựng Ở Quy Mô Quốc Gia",
+        "5. Chỉnh Trang Đô Thị — Chiến Tranh Tiếp Tục Bằng Giấy Phép Và Xa Lộ",
+        "6. Bạo Loạn, Phá Bỏ Biểu Tượng Và Quyền Định Nghĩa Di Sản",
+        "7. Cơ Chế Rửa Nguồn Gốc",
+        "8. Ma Trận So Sánh — Phá Hủy, Bảo Tồn Và Phục Dựng",
+        "9. Giả Thuyết Hậu Tartaria Mạnh Nhất",
+        "10. Cách Điều Tra Mà Không Biến Tartaria Thành Đức Tin",
+        "Nguồn Đã Mở Trực Tiếp / Sources Opened Directly",
+        "Đọc Thêm Chưa Mở Được Theo Từng Đoạn Trong Lần Này / Further Reading Not Opened Passage-by-Passage in This Run"
+      ],
+      "wikilinks": [],
+      "mdlinks": [],
+      "outlinks": [],
+      "backlinks": [
+        "index.md",
+        "MOC - Ancient Civilizations & Hidden History.md",
+        "politics-conspiracy/index.md"
+      ],
+      "words": 5569,
+      "summary": "!một thành phố cổ nhiều mái vòm dần bị thay bởi triển lãm, chiến tranh, xa lộ và tượng đài trống <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small> <small>*AI-generated conceptual illustration — not archival evidence o…"
+    },
     "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md": {
       "path": "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md",
       "title": "I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng",
@@ -40277,6 +40459,7 @@
         "Elite",
         "Gen Z và CBDC - Programmable Money Psychology",
         "Hollywood - Cây Đũa Phép Của Phù Thủy",
+        "Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ",
         "I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng",
         "index",
         "Karma Disclosure - Truth Hidden In Plain Sight",
@@ -40339,6 +40522,7 @@
         "politics-conspiracy/Bức Tường Băng.md",
         "politics-conspiracy/Dark MAGA.md",
         "politics-conspiracy/Elite.md",
+        "politics-conspiracy/Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ.md",
         "politics-conspiracy/I Am Iron Man, I Am Doom - Cái Giá Của Người Hùng.md",
         "politics-conspiracy/Kiểm Soát Tâm Trí.md",
         "politics-conspiracy/MindGeek.md",
@@ -40364,7 +40548,7 @@
         "mental-models/index.md",
         "science-tech/index.md"
       ],
-      "words": 1122,
+      "words": 1185,
       "summary": "**Politics & Conspiracy là nơi vault đọc power structure: ai thiết kế incentive, ai quản trị narrative, ai sở hữu infrastructure, và tại sao số đông thường tưởng mình đang chọn trong khi chỉ đang phản ứng với menu đã được dựng sẵn.** Domain này không dùng \"âm…"
     },
     "politics-conspiracy/Điều mà nền giáo dục và chính phủ không dạy bạn.md": {

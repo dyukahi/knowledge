@@ -104,10 +104,11 @@ Orientation: politics does not stop at elections. It enters the body through rew
 Orientation: use this when political power starts managing history, maps and cosmology. The bridge connects state narrative to memory of the world itself.
 
 1. [[Mudflood]] — enter reset-history politics.
-2. [[Trái Đất Phẳng]] — read cosmology as power narrative, not just geometry argument.
-3. [[Bức Tường Băng]] — connect geography to boundary mythology.
-4. [[Nam Cực - Bí Mật Được Canh Giữ]] — follow guarded terrain.
-5. [[Tartaria]] — bridge into esoterica and ancient memory.
+2. [[Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ]] — World’s Fairs, wars, urban renewal và iconoclasm như các cơ chế làm mỏng di sản; giả thuyết phối hợp vẫn cần chứng minh.
+3. [[Trái Đất Phẳng]] — read cosmology as power narrative, not just geometry argument.
+4. [[Bức Tường Băng]] — connect geography to boundary mythology.
+5. [[Nam Cực - Bí Mật Được Canh Giữ]] — follow guarded terrain.
+6. [[Tartaria]] — bridge into esoterica and ancient memory.
 
 ---
 
@@ -134,6 +135,7 @@ Orientation: use this when political power starts managing history, maps and cos
 - [[Đề Văn 2026 Và Nghi Lễ Thay Ký Ức]] — education, exam ritual, Silicon Valley aspiration and soft memory reset.
 - [[Sự Thật Về Vụ Sập Tháp Đôi WTC]] — high-risk historical case requiring careful evidence separation.
 - [[Bốn Van Lũ Bùn Himalaya 2026 - Hồ Sơ Giả Thuyết Và Kiểm Chứng]] — live Himalayan disaster as Mudflood mechanism and claim-discipline case.
+- [[Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ]] — case matrix tách phá hủy, bảo tồn, phục dựng và tổng hợp hậu Tartaria theo kỷ luật nguồn.
 
 ---
 

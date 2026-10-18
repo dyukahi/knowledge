@@ -33,16 +33,18 @@ Một claim về niên đại cần kỷ luật nguồn. Một symbol của Atla
 
 1. [[Lịch Sử Song Song — Khi Thế Giới Đồng Bộ]] — unified timeline và pattern đồng bộ lạ.
 2. [[Tartaria]] — old world architecture và erased civilization lens.
-3. [[Atlantis]] — memory của fallen high civilization.
-4. [[Lemuria]] — lost continent, consciousness và ancient memory.
-5. [[Muldashev Và Năm Nhân Loại - Lịch Sử Bị Quên Hay Bản Đồ Huyền Học]] — bản đồ năm nhân loại, Theosophy, Aggañña và vòng lặp văn minh.
-6. [[Annunaki]] — gods, genetic myth và ancient astronaut layer.
+3. [[Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ]] — đối chiếu World’s Fairs, chiến tranh, tái thiết, urban renewal và iconoclasm bằng case matrix có counterexample.
+4. [[Atlantis]] — memory của fallen high civilization.
+5. [[Lemuria]] — lost continent, consciousness và ancient memory.
+6. [[Muldashev Và Năm Nhân Loại - Lịch Sử Bị Quên Hay Bản Đồ Huyền Học]] — bản đồ năm nhân loại, Theosophy, Aggañña và vòng lặp văn minh.
+7. [[Annunaki]] — gods, genetic myth và ancient astronaut layer.
 
 ---
 
 ## Civilizations & Resets
 
 - [[Tartaria]] — old world / mud flood / architecture memory.
+- [[Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ]] — documented heritage loss, reconstruction and the bounded hypothesis of cumulative cleanup waves.
 - [[Tartaria và Vạn Lý Trường Thành]] — wall, empire memory và geography control.
 - [[Atlantis]] — crystal tech, Law of One, catastrophe và loosh framework.
 - [[Lemuria]] — feminine/earth memory, Pacific myth và subtle civilization.

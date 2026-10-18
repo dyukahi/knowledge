@@ -42,11 +42,11 @@ Nếu đây là lần đầu vào vault, đừng đọc như đang tìm một h�
 | ☸️ **Theravāda** | 41 | Kinh tạng Pāli, giáo lý, thực hành, Vi Diệu Pháp, provenance |
 | 🏥 **Health** | 27 | body sovereignty, terrain theory, metabolic protocols |
 | 🧩 **Mental Models** | 47 | nhận thức, tâm lý học, framework để đọc reality |
-| 🏛️ **Politics & Conspiracy** | 29 | power structure, controlled narrative, geopolitics |
+| 🏛️ **Politics & Conspiracy** | 30 | power structure, controlled narrative, geopolitics |
 | 🔬 **Science & Tech** | 21 | revisionist science, AI, cosmology, suppressed tech |
 | 💰 **Crypto & Finance** | 19 | money, Bitcoin, gold, privacy, financial sovereignty |
 
-**Total:** 299 notes / bài viết.
+**Total:** 300 notes / bài viết.
 **Graph status:** 0 broken links tracked in knowledge map after latest update.
 
 ---
@@ -334,6 +334,7 @@ Nếu muốn xem cách vault đọc các sự kiện đang nóng mà vẫn giữ
 - [[Nam Cực - Bí Mật Được Canh Giữ]] | [[Operation Paperclip]]
 - [[Sự Thật Về Vụ Sập Tháp Đôi WTC]]
 - [[Thế Chiến - Chiến Dịch Dọn Dẹp]]
+- [[Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ]] — World’s Fairs, WWI/WWII, urban renewal và iconoclasm như các làn sóng làm mỏng di sản và ký ức.
 - [[Sự Thật Đen Tối Về Phim Khiêu Dâm]] | [[MindGeek]]
 
 ### 🔬 Science & Tech
@@ -349,6 +350,10 @@ Nếu muốn xem cách vault đọc các sự kiện đang nóng mà vẫn giữ
 ---
 
 ## Recent Updates / Cập Nhật Gần Đây
+
+### October 18, 2026
+
+- **[[Hậu Tartaria - Những Làn Sóng Dọn Sạch Thế Giới Cũ]]** — bài song ngữ phân tầng World’s Fairs, hai thế chiến, urban renewal và iconoclasm; giữ rõ dữ kiện, mẫu hình hội tụ, counterexample và giới hạn của giả thuyết chiến dịch phối hợp.
 
 ### October 12, 2026
 
