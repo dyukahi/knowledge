@@ -31,6 +31,12 @@ sources:
   - https://www.rva.gov/richmond-city-council/confederate-monuments-disposition
   - https://exhibitions.bristolmuseums.org.uk/the-colston-statue/
   - https://www.bbc.co.uk/news/uk-england-bristol-68569148
+  - https://commons.wikimedia.org/wiki/File:1626_map_of_Tartary_by_John_Speed.jpg
+  - https://digitalcollections.nypl.org/items/0f5b7f40-857d-0132-7be9-58d385a7b928
+  - https://commons.wikimedia.org/wiki/File:Map_of_Palmanova_in_1593_by_Joris_Hoefnagel.jpg
+  - https://whc.unesco.org/document/159727
+  - https://www.thelondonarchives.org/your-research/research-guides/second-world-war-bomb-damage
+  - https://www.layersoflondon.org/map/overlays/bomb-damage-1945
 related:
   - "[[Tartaria]]"
   - "[[Mudflood]]"
@@ -80,9 +86,57 @@ Triển lãm Thế giới có thể phá vì công trình được thiết kế 
 
 *This distinction must guide the entire essay: **similar effects do not prove a common command**. Yet when similar effects recur often enough, they can create a memory-replacement system even without a single control room.*
 
+> **His Story là lời khai. Tartaria là mô hình cạnh tranh. Vật chứng là dữ liệu. Không bên nào được mặc định làm thẩm phán.**
+>
+> ***His Story* is testimony. Tartaria is a competing model. Material traces are the data. Neither side is granted the judge’s seat by default.**
+
+Cách đọc này không hỏi hồ sơ chính thống có “cho phép” nghi vấn hay không. Nó hỏi mỗi mô hình giải thích được bao nhiêu vật chứng, phải vá bao nhiêu khoảng trống và phát hiện nào có thể khiến nó sai. Dữ liệu chính thống được dùng như lời khai của thiết chế kế thừa; dữ liệu xét lại được dùng như giả thuyết cần tạo ra dự đoán. Bản đồ, ảnh và niên đại cũng phải chịu kiểm tra nguồn gốc; chúng không tự xác thực chỉ vì là vật thể. Hai bên gặp nhau ở vật thể, bản đồ, lớp đất, cao độ, vật liệu và chuỗi sở hữu.
+
+*This reading does not ask whether institutional records “permit” doubt. It asks how much material evidence each model explains, how many gaps it must patch, and what discovery could make it wrong. Mainstream data is treated as testimony from successor institutions; revisionist data is treated as a hypothesis that must generate predictions. Maps, photographs, and dates also require provenance checks; material form does not authenticate itself. The two meet in objects, maps, soil layers, elevations, materials, and chains of ownership.*
+
 ---
 
-## 2. Triển lãm Thế giới — Dựng Thành Phố Lý Tưởng Rồi Tháo Bỏ
+## 2. Bản Đồ Tartary — Vật Chứng Và Giới Hạn Của Một Cái Tên
+
+[![A Newe Mape of Tartary — John Speed, 1626](../assets/illustrations/hau-tartaria/11-john-speed-tartary-1626.webp)](https://commons.wikimedia.org/wiki/File:1626_map_of_Tartary_by_John_Speed.jpg)
+<small>Bản đồ do John Speed thực hiện, 1626. Ảnh dẫn xuất 1.600 px, chuyển WebP và nén để hiển thị; bản gốc 12.457×9.647 trên Wikimedia Commons, Public Domain Mark 1.0. Đây là tư liệu bản đồ, không tự chứng minh một đế chế thống nhất.</small>
+<small>*Map by John Speed, 1626. This 1,600-pixel display derivative was converted to WebP and compressed; the 12,457×9,647 source is hosted by Wikimedia Commons under Public Domain Mark 1.0. It is cartographic evidence, not proof of a unified empire.*</small>
+
+Bản đồ John Speed ghi một vùng rộng dưới tên Tartary và chia nó thành nhiều khu vực, dân tộc và địa danh mà một nhà làm bản đồ Anh thế kỷ mười bảy biết hoặc tưởng rằng mình biết. Dữ kiện đầu tiên chỉ là vậy: cái tên tồn tại, phạm vi của nó rộng và cách mô tả phản ánh hệ tri thức địa lý của thời đại ấy.
+
+*John Speed’s map labels a broad region as Tartary and subdivides it into territories, peoples, and places known—or imagined—by a seventeenth-century English cartographer. The first observation is only this: the name existed, its scope was large, and its description reflected the geographic knowledge system of its time.*
+
+Cách giải thích chính thống xem Tartary là ngoại danh rộng cho nhiều cộng đồng Á-Âu, không phải tên một nhà nước duy nhất. Cách đọc xét lại hỏi vì sao nhãn ấy tồn tại dai dẳng trên nhiều atlas rồi biến mất khỏi trí nhớ phổ thông khi các đế chế và biên giới hiện đại được chuẩn hóa. Hai cách đọc phải được kiểm bằng chuỗi bản đồ có niên đại, người vẽ, nhà xuất bản và chú giải — không bằng một ảnh đơn lẻ.
+
+*The institutional interpretation treats Tartary as a broad exonym for many Eurasian peoples rather than one state. The revisionist interpretation asks why the label persisted across atlases and then disappeared from popular memory as modern empires and borders were standardized. Both readings must be tested against a dated sequence of maps, cartographers, publishers, and legends—not a single image.*
+
+NYPL còn lưu một bản **A map of independent Tartary** của Samuel Dunn, tạo năm 1786 và ấn hành trong atlas năm 1788. Chênh lệch “ngày tạo/ngày ấn hành” được giữ nguyên như dữ liệu catalogue, không bị ép thành một mốc duy nhất. Một atlas nhiều thời kỳ như vậy là điểm khởi đầu cho nghiên cứu sự co lại và đổi nghĩa của nhãn Tartary.
+
+*NYPL also catalogues Samuel Dunn’s **A map of independent Tartary**, created in 1786 and issued in an atlas in 1788. The “created/issued” difference is retained as catalogue data rather than collapsed into one date. A multi-period atlas sequence is the proper starting point for studying how the Tartary label contracted or changed meaning.*
+
+---
+
+## 3. Pháo Đài Hình Sao — Hình Học Lan Truyền Hay Hạ Tầng Được Tiếp Quản?
+
+[![Palmanova — Joris Hoefnagel, depicted 1593](../assets/illustrations/hau-tartaria/12-palmanova-1593.webp)](https://commons.wikimedia.org/wiki/File:Map_of_Palmanova_in_1593_by_Joris_Hoefnagel.jpg)
+<small>Palmanova do Joris Hoefnagel thể hiện với niên đại 1593. Ảnh nguồn từ [Toronto Public Library](https://www.torontopubliclibrary.ca/detail.jsp?Entt=RDMDC-DC-JRR2341&R=DC-JRR2341) qua Wikimedia Commons; trang file ghi [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) và thông tin public-domain. Bản WebP đã được thu nhỏ/chuyển định dạng. Niên đại mô tả và lịch sử ấn bản không được gộp làm một.</small>
+<small>*Palmanova as depicted by Joris Hoefnagel, dated 1593. The source is [Toronto Public Library](https://www.torontopubliclibrary.ca/detail.jsp?Entt=RDMDC-DC-JRR2341&R=DC-JRR2341) via Wikimedia Commons; the file page records [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) and public-domain information. The WebP is resized and reformatted. Depicted date and publication history are not collapsed into one date.*</small>
+
+Palmanova cho thấy một pháo đài hình sao có thể được đặt trong chuỗi lịch sử cụ thể. Hồ sơ ICOMOS đọc nó như sản phẩm của kiến trúc phòng thủ “alla moderna”, phát triển khi thuốc súng và pháo binh buộc tường thành phải thấp hơn, dày hơn và tạo trường bắn chéo. Đây là lời giải kỹ thuật có tài liệu, không chỉ một nhãn áp lên hình học.
+
+*Palmanova shows that a star fort can be placed within a specific historical sequence. ICOMOS reads it as a product of “alla moderna” defensive architecture, developed as gunpowder and artillery favored lower, thicker walls and interlocking fire. This is a documented technical interpretation, not merely a label applied to geometry.*
+
+Nhưng pháo đài hình sao vẫn đặt ra câu hỏi mạng lưới chính đáng: thiết kế lan truyền qua sách, kỹ sư và đế chế nhanh đến đâu; công trình nào được xây mới; công trình nào kế thừa lớp đất, nước hoặc thành lũy cũ; việc gán tên phản ánh người khởi dựng hay người cải tạo cuối cùng? Trả lời cần các giai đoạn xây dựng, bản đồ vây hãm, hồ sơ chi tiêu, thủy hệ và ảnh hiện đại cùng tỷ lệ.
+
+*Star forts still raise legitimate network questions: how quickly designs spread through books, engineers, and empires; which sites were newly built; which inherited older earthworks or water systems; and whether attribution names the founder or the last major renovator. Answering requires construction phases, siege maps, expenditures, hydraulics, and modern imagery at comparable scale.*
+
+Một hình ngôi sao không đủ chứng minh Tartaria, cũng không đủ để đóng câu hỏi bằng từ “Vauban”. Palmanova trở thành trường hợp đối chứng: nếu những pháo đài hình sao khác có chuỗi hồ sơ tương tự, sự lan truyền kỹ thuật là lời giải mạnh; nếu không, khoảng trống cần được giữ mở theo từng địa điểm.
+
+*A star shape neither proves Tartaria nor closes the question through the word “Vauban.” Palmanova becomes a control case: if other forts show comparable documentary sequences, diffusion gains strength; if they do not, the gaps should remain open site by site.*
+
+---
+
+## 4. Triển lãm Thế giới — Dựng Thành Phố Lý Tưởng Rồi Tháo Bỏ
 
 ![một đại lộ triển lãm thế kỷ mười chín sáng rực, phía sau là công nhân tháo dỡ các mặt tiền tạm](../assets/illustrations/hau-tartaria/02-worlds-fairs.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -106,7 +160,7 @@ Vậy Triển lãm Thế giới chứng minh điều gì? Không phải rằng m
 
 ---
 
-## 3. Thế chiến I — Xóa Đế Chế, Cộng Đồng Và Kho Lưu Trữ
+## 5. Thế chiến I — Xóa Đế Chế, Cộng Đồng Và Kho Lưu Trữ
 
 ![một ga tàu và thư viện đầu thế kỷ hai mươi bị pháo kích, bản đồ biên giới rách phía sau](../assets/illustrations/hau-tartaria/03-world-war-one.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -126,7 +180,7 @@ Trong tầng hậu Tartaria, Thế chiến I là làn sóng đứt mạch đầu
 
 ---
 
-## 4. Thế chiến II — Phá Hủy Ở Quy Mô Công Nghiệp, Phục Dựng Ở Quy Mô Quốc Gia
+## 6. Thế chiến II — Phá Hủy Ở Quy Mô Công Nghiệp, Phục Dựng Ở Quy Mô Quốc Gia
 
 ![hai nửa thành phố: một bên bão lửa và đổ nát, một bên đang phục dựng phố cổ từ bản vẽ](../assets/illustrations/hau-tartaria/04-world-war-two.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -144,13 +198,23 @@ Dresden cho một biến thể khác. Frauenkirche sụp sau trận ném bom nă
 
 *Dresden offers another variation. The Frauenkirche collapsed after the 1945 bombing; under East Germany, the ruins were kept as an antiwar memorial. After reunification, the church was reconstructed from 1994 to 2005, reusing original stones where possible. The same monument passed through two opposite memory policies: preserve the wound or restore the prewar form.*
 
+### Bản Đồ Thiệt Hại London — Thấy Kết Quả, Chưa Thấy Ý Định
+
+London Archives bảo tồn 110 tờ bản đồ tỉ lệ 1:2.500, dựng trên nền Ordnance Survey 1916 và cập nhật đến 1940. Màu sắc phân loại **mức độ thiệt hại** — từ hư hại do sức nổ đến “phá hủy hoàn toàn” hoặc “không thể sửa”; màu xanh đánh dấu khu giải tỏa, còn vòng tròn đánh dấu vị trí V1/V2. Có thể tự quan sát lớp dữ liệu này trên [Layers of London](https://www.layersoflondon.org/map/overlays/bomb-damage-1945), nơi bản đồ được đặt lên thành phố hiện tại.
+
+*The London Archives preserves 110 maps at 1:2,500 scale, based on the 1916 Ordnance Survey and updated to 1940. The colors classify **damage severity**—from general blast damage to “total destruction” or “damaged beyond repair”—while green denotes clearance areas and circles mark V1/V2 locations. The layer can be inspected on [Layers of London](https://www.layersoflondon.org/map/overlays/bomb-damage-1945), where it is compared with the present city.*
+
+Các màu ấy chứng minh nơi và mức độ thiệt hại được ghi nhận. Chúng chưa chứng minh vì sao mục tiêu bị chọn. Muốn kiểm giả thuyết “dọn sạch kiến trúc cũ”, phải chồng thêm mật độ dân cư, ga tàu, nhà máy, cảng, vật liệu xây dựng, tầm bay và giới hạn dữ liệu. Nếu lõi kiến trúc thế giới cũ bị phá vượt mức các biến ấy dự đoán, đó là dị thường đáng điều tra, chưa phải bằng chứng về động cơ nhắm mục tiêu.
+
+*The colors document where and how severely damage was recorded. They do not establish why targets were chosen. Testing an “old-world cleanup” hypothesis requires additional layers: population density, railways, industry, ports, construction materials, aircraft range, and recording limits. Destruction beyond what those variables predict would warrant investigation as a significant anomaly; it would not by itself establish targeting intent.*
+
 Vì vậy Thế chiến II không chỉ là làn sóng dọn sạch. Nó là một máy tạo quyền lựa chọn cho người tái thiết: phần nào phải được xây lại, phần nào nên để thành phế tích, phần nào cần thay bằng hình thức mới và câu chuyện nào sẽ giải thích quyết định ấy.
 
 *World War II was therefore not merely a wave of clearance. It created extraordinary discretionary power for reconstructors: what should be rebuilt, what should remain in ruins, what should be replaced, and which story would explain those choices.*
 
 ---
 
-## 5. Chỉnh Trang Đô Thị — Chiến Tranh Tiếp Tục Bằng Giấy Phép Và Xa Lộ
+## 7. Chỉnh Trang Đô Thị — Chiến Tranh Tiếp Tục Bằng Giấy Phép Và Xa Lộ
 
 ![một khu phố lịch sử bị chia đôi bởi xa lộ, bản đồ quy hoạch và quyết định thu hồi đất phủ lên mái nhà](../assets/illustrations/hau-tartaria/05-urban-renewal.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -170,7 +234,43 @@ Không cần một mệnh lệnh “xóa thế giới cũ”. Mỗi bên có th�
 
 ---
 
-## 6. Bạo Loạn, Phá Bỏ Biểu Tượng Và Quyền Định Nghĩa Di Sản
+## 8. Đại Hỏa Hoạn, Nâng Cốt Đường Và Những Tầng Bị Chôn
+
+![thành phố sau đại hỏa hoạn, công nhân nâng cao độ đường, cửa sổ cũ nằm dưới vỉa hè và hệ cống lộ ra](../assets/illustrations/hau-tartaria/13-fire-street-raising.webp)
+<small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay bằng chứng rằng các cơ chế này luôn xảy ra cùng nhau.</small>
+<small>*AI-generated conceptual illustration — not archival evidence or proof that these mechanisms always occurred together.*</small>
+
+Đại hỏa hoạn, nâng cốt đường, xây cống và tầng cửa sổ nằm dưới vỉa hè là bốn loại dấu vết khác nhau. Chúng có thể xuất hiện trong cùng một thành phố nhưng không được mặc định là một chuỗi nhân quả. Một cửa sổ thấp hơn đường có thể là tầng hầm nguyên thủy, kết quả nâng đường có hồ sơ, sụt lún, bồi lấp hoặc lớp vật liệu được đổ thêm sau thảm họa.
+
+*Urban fires, street elevation, sewer construction, and windows below present sidewalks are four different kinds of evidence. They may appear in the same city, but they should not be assumed to form one causal chain. A below-grade window may be an original basement, documented street raising, subsidence, deposited sediment, or fill added after a disaster.*
+
+Để phân biệt, cần đặt ảnh có ngày cạnh cao độ khảo sát, bản vẽ cống, giấy phép, lớp vật liệu và hồ sơ quyền sở hữu. Nếu đường được nâng, phải tìm nơi đất lấp đến từ đâu và cửa ra vào được sửa thế nào. Nếu một trận cháy đi trước tái quy hoạch, phải ghi rõ khu cháy, quy chuẩn mới, người mua đất và công trình nào được phép trở lại. Người hưởng lợi sau biến cố là đầu mối điều tra, không tự động là thủ phạm gây biến cố.
+
+*Distinguishing these mechanisms requires dated photographs, surveyed elevations, sewer plans, permits, material layers, and ownership records. If a street was raised, the source of fill and the alteration of entrances should be traced. If fire preceded redevelopment, the burned area, new codes, land buyers, and buildings permitted to return should be recorded. Beneficiaries after a disaster are leads for inquiry, not automatic perpetrators.*
+
+Giả thuyết mudflood mạnh lên khi nhiều địa điểm có cùng lớp chôn, cùng khoảng thời gian và thiếu lời giải địa phương tương xứng. Nó yếu đi khi từng địa điểm có hồ sơ nâng đường, nền móng và sửa cửa nhất quán. Dữ liệu cần được so theo thành phố, không bằng một album ảnh tầng hầm gom từ khắp thế giới.
+
+*The mudflood hypothesis gains strength when multiple sites share comparable buried layers, dates, and a lack of adequate local explanations. It weakens when each site has consistent records of street raising, foundations, and entrance alterations. The comparison must be city-specific, not a global album of unrelated basement photographs.*
+
+---
+
+## 9. Tái Dân Cư, Trẻ Em Di Dời Và Đứt Dòng Gia Phả
+
+Các chương trình đưa trẻ em rời khỏi thành phố, làn sóng nhập cư, chiến tranh và tái định cư có thể làm đứt quan hệ giữa cộng đồng mới với kiến trúc mà họ tiếp quản. Nhưng sự tồn tại của orphan trains hay đổi tên trẻ không tự chứng minh một kế hoạch tái dân cư cho các thành phố Tartaria. Liên kết ấy chỉ đứng được khi có dữ liệu nơi đi–nơi đến, thời điểm tái thiết, địa chỉ cư trú, đổi tên và chuyển quyền tài sản.
+
+*Programs that moved children out of cities, migration waves, wars, and resettlement can break the relationship between new communities and inherited architecture. But orphan trains and child renaming do not by themselves prove a plan to repopulate Tartarian cities. That link requires origin-and-destination data, reconstruction timing, residential addresses, name changes, and property transfers.*
+
+Câu hỏi vẫn đáng mở: khi một thế hệ mới không có gia phả, ký ức địa phương hoặc người truyền nghề, ai còn khả năng phản bác câu chuyện nguồn gốc mới của thành phố? Nhưng câu hỏi phải đi sau dữ liệu, không được dùng để biến khoảng trống thành kết luận.
+
+*The question remains worth asking: when a new generation lacks genealogy, local memory, or craft transmission, who can still challenge a city’s new origin story? Yet the question must follow evidence; it cannot turn absence into conclusion.*
+
+V2 vì vậy không dùng trẻ em như hình tượng gây sốc. Nó xem đứt dòng gia phả là một biến cần kiểm tra song song với đất đai, archive và tái thiết. Nếu các chuỗi ấy không giao nhau trong hồ sơ, giả thuyết tái dân cư phải được bỏ.
+
+*V2 therefore does not use children as a dramatic symbol. It treats broken genealogy as a variable to test alongside land, archives, and reconstruction. If those chains do not intersect in the records, the repopulation hypothesis must be discarded.*
+
+---
+
+## 10. Bạo Loạn, Phá Bỏ Biểu Tượng Và Quyền Định Nghĩa Di Sản
 
 ![một tượng đài giữa quảng trường, nửa bị kéo đổ bởi đám đông và nửa được hạ bằng cần cẩu theo quyết định chính quyền](../assets/illustrations/hau-tartaria/06-iconoclasm.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -194,7 +294,7 @@ Vì vậy tầng Tartaria không nên hỏi đơn giản “tượng còn hay m�
 
 ---
 
-## 7. Cơ Chế Rửa Nguồn Gốc
+## 11. Cơ Chế Rửa Nguồn Gốc
 
 ![một tòa nhà cổ đi qua chuỗi đổi biển tên, đổi công năng, mất hồ sơ và cuối cùng chỉ còn ảnh lưu trữ](../assets/illustrations/hau-tartaria/07-provenance-laundering.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -214,7 +314,7 @@ Mẫu hình đúng không phải “mọi hồ sơ đều giả”. Mẫu hình 
 
 ---
 
-## 8. Ma Trận So Sánh — Phá Hủy, Bảo Tồn Và Phục Dựng
+## 12. Ma Trận So Sánh — Phá Hủy, Bảo Tồn Và Phục Dựng
 
 ![bàn nghiên cứu với bốn hồ sơ: công trình triển lãm tạm, Eiffel còn lại, Warsaw phục dựng và Colston vào bảo tàng](../assets/illustrations/hau-tartaria/08-case-matrix.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -236,7 +336,7 @@ Mẫu hình đúng không phải “mọi hồ sơ đều giả”. Mẫu hình 
 
 ---
 
-## 9. Giả Thuyết Hậu Tartaria Mạnh Nhất
+## 13. Giả Thuyết Hậu Tartaria Mạnh Nhất
 
 ![một lớp kiến trúc cổ còn lộ dưới thành phố hiện đại, phía trên là mạng đường và bảng tên mới](../assets/illustrations/hau-tartaria/09-strongest-thesis.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -260,7 +360,7 @@ Câu hỏi kết thúc không phải “Tartaria có thật không?” mà là:
 
 ---
 
-## 10. Cách Điều Tra Mà Không Biến Tartaria Thành Đức Tin
+## 14. Cách Điều Tra Mà Không Biến Tartaria Thành Đức Tin
 
 ![một nhà nghiên cứu so bản đồ, vật liệu, bản vẽ và ảnh công trường trước khi nối các điểm](../assets/illustrations/hau-tartaria/10-investigation-method.webp)
 <small>Minh họa khái niệm do AI tạo — không phải ảnh tư liệu hay phục dựng lịch sử.</small>
@@ -277,6 +377,10 @@ Cũng phải chủ động tìm phản ví dụ. Nếu một Triển lãm Thế 
 Mục tiêu không phải chứng minh mọi thứ thuộc Tartaria. Mục tiêu là giành lại quyền hỏi về nguồn gốc vật chất của thế giới đang chứa chúng ta — bằng tò mò có kỷ luật, không bằng một đáp án lười mới.
 
 *The goal is not to prove that everything belonged to Tartaria. It is to recover the right to question the material origins of the world that contains us—through disciplined curiosity, not through another lazy answer.*
+
+Vault không khép hố thỏ bằng một bản án. Nó đặt vật chứng, lời kể chính thống, mô hình xét lại và các khoảng trống cạnh nhau; phần còn lại thuộc về nhân sinh quan, trải nghiệm và khả năng tự hỏi của mỗi người đọc.
+
+*The vault does not close the rabbit hole with a verdict. It places material traces, institutional accounts, revisionist models, and unresolved gaps side by side; the remainder belongs to each reader’s worldview, experience, and willingness to question.*
 
 ---
 
