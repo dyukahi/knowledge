@@ -1,6 +1,6 @@
 ---
-title: "Augmented Intelligence - Trí Tuệ Tăng Cường Hay Tháp Babel Mới"
-description: "AI có thể giữ phần nhớ để con người giữ phần nghĩ. Nhưng nếu thư viện đó thuộc về người khác, nửa máy trong bộ óc nửa người nửa máy sẽ không thuộc về ta: Atlantis và Babel là hai lời cảnh báo cũ cho cùng một tham vọng."
+title: "Trí Tuệ Tăng Cường Hay Tháp Babel Mới"
+description: "AI giữ phần nhớ, người giữ phần nghĩ. Nhưng nửa máy trong bộ óc nửa người nửa máy thuộc về ai? Atlantis và Babel là hai lời cảnh báo cũ."
 aliases:
   - "Augmented Intelligence"
   - "Trí Tuệ Tăng Cường"
