@@ -147,6 +147,7 @@ Orientation: for readers dealing with algorithmic worldview, AI dependence and a
 
 ## Flagship Articles
 
+- [[Game Of Thrones Trong Top Heroes]] — guild politics in Top Heroes as Game of Thrones: tyrant inevitability, zero-sum ruins, negotiate or follow, server merge as winter.
 - [[Mental Model]] — the domain's root concept.
 - [[Abilene Paradox - Nghịch Lý Đồng Thuận Giả|Nghịch Lý Abilene]] — group preference failure, pluralistic ignorance and false consensus.
 - [[Dân Tâm Là Thiên Tâm - Thiên Mệnh Và Giới Hạn Của Quyền Lực]] — bài thuần Việt về Thiên mệnh, dân bản, tính chính danh có điều kiện và giới hạn của tuyên truyền trước đời sống thật.

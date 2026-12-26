@@ -111,6 +111,7 @@ Orientation: use this when tech becomes governance and medicine. The route shows
 
 ## Flagship Articles
 
+- [[Augmented Intelligence - Trí Tuệ Tăng Cường|Trí Tuệ Tăng Cường Hay Tháp Babel Mới]] — augmented intelligence vs a new Babel: cognitive offloading, who holds the library keys, Atlantis as warning.
 - [[Khoa Học Xét Lại]] — foundational method and warning label.
 - [[AI]] — intelligence, agency and the machine mirror.
 - [[Giai Cấp Lao Động Tổng Hợp - Khi Capital Sở Hữu Đội Quân Không Ngủ]] — synthetic labor efficiency, ownership architecture and the productivity surplus.

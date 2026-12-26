@@ -41,12 +41,12 @@ Nếu đây là lần đầu vào vault, đừng đọc như đang tìm một h�
 | 🔮 **Esoterica** | 79 | metaphysics, occult, ancient civilizations, spiritual pattern |
 | ☸️ **Theravāda** | 41 | Kinh tạng Pāli, giáo lý, thực hành, Vi Diệu Pháp, provenance |
 | 🏥 **Health** | 27 | body sovereignty, terrain theory, metabolic protocols |
-| 🧩 **Mental Models** | 47 | nhận thức, tâm lý học, framework để đọc reality |
+| 🧩 **Mental Models** | 48 | nhận thức, tâm lý học, framework để đọc reality |
 | 🏛️ **Politics & Conspiracy** | 30 | power structure, controlled narrative, geopolitics |
-| 🔬 **Science & Tech** | 21 | revisionist science, AI, cosmology, suppressed tech |
+| 🔬 **Science & Tech** | 22 | revisionist science, AI, cosmology, suppressed tech |
 | 💰 **Crypto & Finance** | 19 | money, Bitcoin, gold, privacy, financial sovereignty |
 
-**Total:** 300 notes / bài viết.
+**Total:** 302 notes / bài viết.
 **Graph status:** 0 broken links tracked in knowledge map after latest update.
 
 ---
@@ -304,6 +304,7 @@ Nếu muốn xem cách vault đọc các sự kiện đang nóng mà vẫn giữ
 
 ### 🧩 Mental Models
 
+- [[Game Of Thrones Trong Top Heroes]] — server SLG như Game of Thrones: tyrant là tất yếu, dân chủ chết trong trò chơi tổng bằng không, đủ mạnh để đàm phán hoặc đi theo.
 - [[Tam Quốc Ngoại Truyện - Thanh Mã Kế]] — ngụ ngôn về dân tâm, cuộc đua giành xa phu và đường lui giữa vòng quay xe, đất, tiền.
 - [[Gautama Giữa Thời Đại Thuật Toán|Nếu Đức Phật Sống Trong Thời Đại Smartphone]] — một giả định kính trọng để soi lại cách học Phật và sống giữa thời đại số.
 - [[Panem et Circenses - Khi Đấu Trường Nằm Trong Túi]] — từ lời châm biếm của Juvenal đến phim ngắn AI Trung Quốc, dòng nội dung cá nhân hóa và ranh giới giữa nghỉ ngơi với gây mê nhận thức.
@@ -339,6 +340,7 @@ Nếu muốn xem cách vault đọc các sự kiện đang nóng mà vẫn giữ
 
 ### 🔬 Science & Tech
 
+- [[Augmented Intelligence - Trí Tuệ Tăng Cường|Trí Tuệ Tăng Cường Hay Tháp Babel Mới]] — AI giữ phần nhớ, người giữ phần nghi; Load → Think → Act → Forget, Atlantis và Babel như hai lời cảnh báo.
 - [[Khoa Học Xét Lại]] | [[AI]] | [[AGI Không Có Khuôn Mặt]] | [[Giai Cấp Lao Động Tổng Hợp - Khi Capital Sở Hữu Đội Quân Không Ngủ]] | [[AI Và Cái Chết Của Bản Quyền Công Nghiệp]] | [[Nikola Tesla]]
 - [[Giải Mã Năng Lượng Hạt Nhân & Cú Lừa Phóng Xạ]]
 - [[Vũ Khí Năng Lượng Định Hướng]]
@@ -350,6 +352,12 @@ Nếu muốn xem cách vault đọc các sự kiện đang nóng mà vẫn giữ
 ---
 
 ## Recent Updates / Cập Nhật Gần Đây
+
+### December 25, 2026
+
+- **[[Game Of Thrones Trong Top Heroes]]** — Top Heroes đọc như Game of Thrones: năm ruin level 5, một tyrant, mùa đông là merge; kẻ mạnh chỉ chia khi không nuốt được hết.
+- **[[Augmented Intelligence - Trí Tuệ Tăng Cường|Trí Tuệ Tăng Cường Hay Tháp Babel Mới]]** — trí tuệ tăng cường hay tháp Babel mới: cộng sinh với máy mà không giao chìa khóa thư viện.
+- **Cập nhật bản đồ tri thức** — thêm hai bài vào Mental Models Gateway, Science & Tech Gateway, root navigation và knowledge map; root count 302 notes, broken links giữ ở 0.
 
 ### October 18, 2026
 
